@@ -1,0 +1,5 @@
+analyzer:
+  exclude:
+    - "lib/l10n/**"
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"

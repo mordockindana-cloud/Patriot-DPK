@@ -1,0 +1,3 @@
+flutter pub get
+Поиск транзитивной зависимости dio в pubspec.lock:
+dio:

@@ -1,0 +1,2 @@
+2.4.1 — отображаемая версия приложения (Version Name для пользователя / App Store).
+35 — целочисленный номер сборки (Version Code для Google Play / Build Number).

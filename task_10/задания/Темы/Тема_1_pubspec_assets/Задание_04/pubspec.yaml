@@ -1,0 +1,3 @@
+dependencies:
+  core_kit:
+    path: ../packages/core_kit
