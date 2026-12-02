@@ -1,0 +1,4 @@
+name: local_fonts
+description: Local font package
+version: 1.0.0
+publish_to: none

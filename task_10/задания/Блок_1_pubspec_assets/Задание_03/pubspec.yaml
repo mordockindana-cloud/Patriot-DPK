@@ -1,0 +1,3 @@
+dependencies:
+  local_fonts:
+    path: packages/local_fonts

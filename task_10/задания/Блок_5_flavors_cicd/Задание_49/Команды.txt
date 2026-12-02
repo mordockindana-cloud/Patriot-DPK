@@ -1,0 +1,4 @@
+flutter pub deps --json > dependencies.json
+dart pub global activate pubviz
+dart pub global run pubviz --input dependencies.json --output dependencies.dot
+dot -Tpng dependencies.dot -o dependencies.png

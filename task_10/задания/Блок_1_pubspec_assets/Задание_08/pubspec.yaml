@@ -1,0 +1,6 @@
+dependencies:
+  flutter_svg: ^2.0.10
+
+flutter:
+  assets:
+    - assets/vectors/

@@ -1,0 +1,7 @@
+def buildTimestamp = (System.currentTimeMillis() / 1000).toInteger()
+
+android {
+    defaultConfig {
+        versionCode buildTimestamp
+    }
+}

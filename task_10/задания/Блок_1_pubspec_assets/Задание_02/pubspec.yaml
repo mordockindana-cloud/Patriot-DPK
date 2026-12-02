@@ -1,0 +1,8 @@
+flutter:
+  fonts:
+    - family: AppFont
+      fonts:
+        - asset: assets/fonts/app_font_regular.ttf
+          style: normal
+        - asset: assets/fonts/app_font_italic.ttf
+          style: italic

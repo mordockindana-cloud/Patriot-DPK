@@ -1,0 +1,3 @@
+dart pub deps
+# Удалить неиспользуемые зависимости из pubspec.yaml
+flutter pub get

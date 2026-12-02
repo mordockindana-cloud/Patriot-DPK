@@ -1,0 +1,4 @@
+<resources>
+    <style name="NormalTheme" parent="Theme.Material3.DayNight">
+    </style>
+</resources>

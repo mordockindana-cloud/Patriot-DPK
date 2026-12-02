@@ -1,0 +1,12 @@
+dev_dependencies:
+  flutter_launcher_icons: ^0.13.1
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: assets/icons/app_icon.png
+  flavors:
+    dev:
+      image_path: assets/icons/app_icon_dev.png
+    prod:
+      image_path: assets/icons/app_icon.png
