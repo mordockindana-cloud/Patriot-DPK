@@ -1,0 +1,10 @@
+name: core_utils
+description: Чистый Dart-пакет с утилитами (без Flutter).
+version: 0.1.0
+repository: https://example.com/lab/core_utils
+
+environment:
+  sdk: ^3.14.0
+
+dev_dependencies:
+  test: ^1.25.0

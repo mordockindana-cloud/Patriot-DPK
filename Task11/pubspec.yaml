@@ -1,0 +1,9 @@
+name: dependency_lab
+description: "Корень монорепозитория: только инструменты, без кода приложения."
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+dev_dependencies:
+  melos: ^6.3.3

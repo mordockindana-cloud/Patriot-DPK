@@ -1,0 +1,3 @@
+dependencies:
+  intl: any
+  dio: any

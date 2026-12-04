@@ -1,0 +1,12 @@
+name: git_conflict
+description: "Два модуля тянут разные ref одного Git-репозитория."
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  v1_dep:
+    path: fixtures/v1_dep
+  branch_dep:
+    path: fixtures/branch_dep

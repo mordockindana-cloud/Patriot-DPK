@@ -1,0 +1,12 @@
+name: case_intl
+description: Воспроизведение конфликта двух пакетов вокруг intl.
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  pkg_old:
+    path: ../fixtures/pkg_old
+  pkg_new:
+    path: ../fixtures/pkg_new

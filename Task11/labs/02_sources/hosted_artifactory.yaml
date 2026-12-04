@@ -1,0 +1,6 @@
+dependencies:
+  internal_auth:
+    hosted:
+      name: internal_auth
+      url: https://pub.internal-company.ru
+    version: ^2.0.0

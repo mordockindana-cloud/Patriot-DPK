@@ -1,0 +1,13 @@
+name: internal_widgets
+description: Внутренний пакет для проверки publish --dry-run.
+version: 0.1.0
+homepage: https://example.com/lab/internal_widgets
+
+environment:
+  sdk: ^3.14.0
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0

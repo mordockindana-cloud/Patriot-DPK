@@ -1,0 +1,18 @@
+name: git_conflict_fixed
+description: "Конфликт ref снят через dependency_overrides."
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  v1_dep:
+    path: ../fixtures/v1_dep
+  branch_dep:
+    path: ../fixtures/branch_dep
+
+dependency_overrides:
+  remote_analytics:
+    git:
+      url: file:///D:/lab_git_pkg.git
+      ref: v1.0.0

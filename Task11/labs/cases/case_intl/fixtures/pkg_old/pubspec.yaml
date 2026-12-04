@@ -1,0 +1,9 @@
+name: pkg_old
+description: Старый модуль, требует intl 0.18.
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  intl: ^0.18.0

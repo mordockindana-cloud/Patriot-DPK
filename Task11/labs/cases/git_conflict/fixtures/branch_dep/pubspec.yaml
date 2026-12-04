@@ -1,0 +1,12 @@
+name: branch_dep
+description: "Зависит от ветки feature/dark-theme."
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  remote_analytics:
+    git:
+      url: file:///D:/lab_git_pkg.git
+      ref: feature/dark-theme

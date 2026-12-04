@@ -1,0 +1,5 @@
+dependencies:
+  custom_ui_kit:
+    git:
+      url: https://github.com/company/custom_ui_kit.git
+      ref: feature/dark-theme

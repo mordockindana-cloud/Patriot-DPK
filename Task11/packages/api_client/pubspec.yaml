@@ -1,0 +1,12 @@
+name: api_client
+description: Сетевой клиент на dio для лаборатории.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  dio: ^5.11.1
+  core_utils:
+    path: ../core_utils

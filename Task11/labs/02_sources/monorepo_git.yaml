@@ -1,0 +1,6 @@
+dependencies:
+  shared_models:
+    git:
+      url: git@gitlab.com:enterprise/mobile-monorepo.git
+      path: packages/shared_models
+      ref: main

@@ -1,0 +1,13 @@
+name: internal_widgets_example
+description: Пример использования пакета internal_widgets.
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  internal_widgets:
+    path: ../

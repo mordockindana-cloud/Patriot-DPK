@@ -1,0 +1,17 @@
+# Задание 8: объявление поддерживаемых платформ
+# Секция platforms допустима в pubspec пакета или плагина.
+# Для приложения её роль выполняют каталоги android/, ios/, web/.
+name: platform_limited_pkg
+version: 0.1.0
+
+environment:
+  sdk: ^3.14.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: ru.lab.platform_limited
+        pluginClass: PlatformLimitedPlugin
+      ios:
+        pluginClass: PlatformLimitedPlugin

@@ -1,0 +1,9 @@
+name: pkg_new
+description: Новый модуль, требует intl 0.19.
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  intl: ^0.19.0

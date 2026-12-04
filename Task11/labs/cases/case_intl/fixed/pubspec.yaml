@@ -1,0 +1,15 @@
+name: case_intl_fixed
+description: Тот же конфликт, снятый через dependency_overrides.
+publish_to: none
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  pkg_old:
+    path: ../fixtures/pkg_old
+  pkg_new:
+    path: ../fixtures/pkg_new
+
+dependency_overrides:
+  intl: ^0.19.0

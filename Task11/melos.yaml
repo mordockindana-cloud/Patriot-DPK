@@ -1,0 +1,11 @@
+name: dependency_lab
+
+packages:
+  - app
+  - packages/*
+
+command:
+  bootstrap:
+    usePubspecOverrides: false
+  version:
+    linkToCommits: false
