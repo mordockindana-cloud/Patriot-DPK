@@ -1,0 +1,60 @@
+name: assets_lab
+description: "Практическая работа 12: управление ресурсами и ассетами Flutter."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+  flutter_svg: ^2.2.0
+  lottie: ^3.3.0
+  path_provider: ^2.1.5
+  archive: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.16.1
+  flutter_gen_runner: ^5.15.0
+
+flutter_gen:
+  output: lib/gen/
+  line_length: 80
+  integrations:
+    flutter_svg: true
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
+    - assets/data/
+    - assets/audio/
+    - assets/binary/
+    - assets/archive/
+
+  fonts:
+    - family: BrandSans
+      fonts:
+        - asset: assets/fonts/BrandSans-Light.ttf
+          weight: 300
+        - asset: assets/fonts/BrandSans-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/BrandSans-Italic.ttf
+          weight: 400
+          style: italic
+        - asset: assets/fonts/BrandSans-Bold.ttf
+          weight: 700
+    - family: BrandMono
+      fonts:
+        - asset: assets/fonts/BrandMono-Regular.ttf
+          weight: 400
+        - asset: assets/fonts/BrandMono-Bold.ttf
+          weight: 700
